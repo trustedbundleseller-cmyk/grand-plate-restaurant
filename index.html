@@ -1,1 +1,179 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Grand Plate | Fine Dining</title>
+<meta name="description" content="Experience exceptional dining at The Grand Plate. Explore our menu and reserve your table.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#111;color:#fff;line-height:1.6}
+header{height:76px;padding:0 8%;display:flex;align-items:center;justify-content:space-between;background:#151515;position:sticky;top:0;z-index:10;border-bottom:1px solid #333}
+.logo{font-size:23px;color:#d6ad62;font-weight:bold;letter-spacing:2px}
+nav{display:flex;gap:25px}
+nav a{color:#fff;text-decoration:none;font-size:14px}
+nav a:hover{color:#d6ad62}
+.hero{min-height:650px;padding:100px 8%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(0,0,0,.9),rgba(0,0,0,.25)),url('https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800') center/cover}
+.hero-content{max-width:650px}
+.tag{color:#d6ad62;letter-spacing:4px;font-size:13px}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.08;margin:20px 0}
+.hero p{color:#ddd;max-width:500px;margin-bottom:30px}
+.btn{display:inline-block;padding:14px 27px;background:#d6ad62;color:#111;text-decoration:none;font-weight:bold;border-radius:3px}
+.btn:hover{background:#f0cb83}
+section{padding:85px 8%}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title span{color:#d6ad62;letter-spacing:3px;font-size:12px}
+.section-title h2{font-size:38px;margin-top:8px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.about img{width:100%;height:390px;object-fit:cover;border-radius:5px}
+.about p{color:#bbb;margin:15px 0}
+.menu-grid,.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.menu-card{background:#1c1c1c;padding:15px;border:1px solid #333;border-radius:5px}
+.menu-card img{width:100%;height:190px;object-fit:cover;border-radius:4px}
+.menu-card h3{margin:12px 0 4px}
+.menu-card p{color:#aaa;font-size:14px}
+.price{color:#d6ad62;font-weight:bold;margin-top:10px}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:5px}
+.booking{background:#191919}
+form{max-width:650px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:15px}
+input,select,textarea{width:100%;padding:14px;background:#252525;border:1px solid #444;color:#fff;border-radius:3px;font:inherit}
+textarea{grid-column:1/-1;min-height:100px}
+form button{grid-column:1/-1;border:0;cursor:pointer;font-size:15px}
+footer{text-align:center;padding:35px 8%;background:#090909;color:#aaa}
+footer strong{color:#d6ad62}
+@media(max-width:700px){
+header{padding:0 5%;height:auto;min-height:70px;flex-wrap:wrap;gap:10px}
+nav{gap:13px;flex-wrap:wrap;padding:10px 0}
+nav a{font-size:12px}
+.hero{min-height:570px;padding:80px 6%}
+section{padding:65px 6%}
+.about{grid-template-columns:1fr}
+.menu-grid,.gallery{grid-template-columns:1fr}
+.menu-card img{height:220px}
+form{grid-template-columns:1fr}
+textarea,form button{grid-column:1}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">THE GRAND PLATE</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#menu">Menu</a>
+<a href="#gallery">Gallery</a>
+<a href="#booking">Booking</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="tag">WELCOME TO THE GRAND PLATE</div>
+<h1>Fine Dining.<br>Unforgettable Moments.</h1>
+<p>Discover exceptional flavours, elegant dining and memorable experiences crafted with passion.</p>
+<a class="btn" href="#booking">Reserve Your Table</a>
+</div>
+</div>
+
+<section id="about">
+<div class="about">
+<img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900" alt="Elegant restaurant dining">
+<div>
+<div class="tag">OUR STORY</div>
+<h2 style="font-size:38px;margin:12px 0">A Taste of Excellence</h2>
+<p>At The Grand Plate, we believe every meal should be an experience. Our chefs combine fresh ingredients, creativity and passion to bring unforgettable flavours to your table.</p>
+<p>Join us for beautiful food, warm hospitality and moments worth sharing.</p>
+<a class="btn" href="#menu">Explore Our Menu</a>
+</div>
+</div>
+</section>
+
+<section id="menu" style="background:#191919">
+<div class="section-title">
+<span>OUR SPECIALTIES</span>
+<h2>Popular Dishes</h2>
+</div>
+<div class="menu-grid">
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700" alt="Grilled steak">
+<h3>Grilled Signature Steak</h3>
+<p>Perfectly grilled with herbs and seasonal sides.</p>
+<div class="price">$24.00</div>
+</div>
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=700" alt="Pasta">
+<h3>Creamy Italian Pasta</h3>
+<p>Fresh pasta with a rich and creamy sauce.</p>
+<div class="price">$18.00</div>
+</div>
+<div class="menu-card">
+<img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=700" alt="Pizza">
+<h3>Classic Italian Pizza</h3>
+<p>Stone-baked pizza with fresh toppings.</p>
+<div class="price">$16.00</div>
+</div>
+</div>
+</section>
+
+<section id="gallery">
+<div class="section-title">
+<span>FOOD & AMBIENCE</span>
+<h2>Our Gallery</h2>
+</div>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=700" alt="Restaurant interior">
+<img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700" alt="Restaurant food">
+<img src="https://images.unsplash.com/photo-1515003197210-e0cd7184f8b5?w=700" alt="Dining experience">
+</div>
+</section>
+
+<section class="booking" id="booking">
+<div class="section-title">
+<span>BOOK YOUR EXPERIENCE</span>
+<h2>Reserve a Table</h2>
+<p style="color:#aaa;margin-top:10px">Fill in your details to request a reservation.</p>
+</div>
+<form id="bookingForm">
+<input id="name" placeholder="Your Name" required>
+<input id="phone" type="tel" placeholder="Phone Number" required>
+<input id="date" type="date" required>
+<select id="guests" required>
+<option value="">Number of Guests</option>
+<option>1 Person</option>
+<option>2 People</option>
+<option>3 People</option>
+<option>4 People</option>
+<option>5+ People</option>
+</select>
+<textarea id="message" placeholder="Special requests (optional)"></textarea>
+<button class="btn" type="submit">Request Booking on WhatsApp</button>
+</form>
+</section>
+
+<footer>
+<strong>THE GRAND PLATE</strong>
+<p>Fine Dining • Great Moments • Beautiful Memories</p>
+<p style="margin-top:12px">© <span id="year"></span> The Grand Plate. Demo website by NEXORA WEB STUDIO.</p>
+</footer>
+
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("date").min=new Date().toISOString().split("T")[0];
+
+document.getElementById("bookingForm").addEventListener("submit",function(e){
+e.preventDefault();
+const name=document.getElementById("name").value.trim();
+const phone=document.getElementById("phone").value.trim();
+const date=document.getElementById("date").value;
+const guests=document.getElementById("guests").value;
+const message=document.getElementById("message").value.trim();
+const text=`Hello, I would like to request a table booking.%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ADate: ${encodeURIComponent(date)}%0AGuests: ${encodeURIComponent(guests)}%0ASpecial Request: ${encodeURIComponent(message)}`;
+window.open("https://wa.me/1234567890?text="+text,"_blank");
+});
+</script>
+</body>
+</html>
+
